@@ -37,7 +37,7 @@ Follow these steps to run the project locally.
 
 1. Clone the repository
 bash
-git clone [YOUR_GITHUB_REPOSITORY_URL](https://github.com/deepak-7777/filesure-ai-financial-insights)
+git clone 
 
 2. Navigate to the project folder
 bash
