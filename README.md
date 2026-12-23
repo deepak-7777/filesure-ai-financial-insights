@@ -37,7 +37,7 @@ Follow these steps to run the project locally.
 
 1. Clone the repository
 bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone [YOUR_GITHUB_REPOSITORY_URL](https://github.com/deepak-7777/filesure-ai-financial-insights)
 
 2. Navigate to the project folder
 bash
@@ -97,9 +97,6 @@ FileSure is deployed using Vercel.
 
 The objective of FileSure is to provide a simple and efficient interface for exploring financial filings, improving data accessibility, and making financial information easier to search and filter.
 
-👨‍💻 Author
-
-Developed as a financial dashboard project using modern frontend technologies.
 
 ⭐ If you find this project useful, consider giving it a star!
 
